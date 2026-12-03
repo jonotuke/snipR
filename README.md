@@ -2,7 +2,7 @@
 
 <!-- README.md is generated from README.qmd. Please edit that file -->
 
-# snipR
+# snipR <a href="https://jonotuke.github.io/snipR/"><img src="man/figures/logo.png" align="right" height="138" alt="snipR website" /></a>
 
 <!-- badges: start -->
 
