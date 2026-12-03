@@ -1,0 +1,26 @@
+# snipR
+
+The goal of snipR is to have a place for commonly used functions
+
+## Installation
+
+You can install the development version of snipR from
+[GitHub](https://github.com/) with:
+
+``` r
+
+# install.packages("pak")
+pak::pak("jonotuke/snipR")
+```
+
+## Example
+
+# Package index
+
+## All functions
+
+- [`get_all_models()`](https://jonotuke.github.io/snipR/reference/get_all_models.md)
+  : Gets all possible models
+- [`grabber()`](https://jonotuke.github.io/snipR/reference/grabber.md) :
+  grabber
+
