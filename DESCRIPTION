@@ -21,6 +21,11 @@ Imports:
     purrr, 
     rlang, 
     stringr, 
-    tibble
+    tibble, 
+    checkmate, 
+    readr
 Depends: R (>= 4.1.0)
 URL: https://jonotuke.github.io/snipR/
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
