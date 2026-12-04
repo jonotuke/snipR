@@ -2,4 +2,6 @@
 
 export(finder)
 export(get_all_models)
+export(get_cramer)
 export(grabber)
+export(plot_cramer)

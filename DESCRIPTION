@@ -17,13 +17,15 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     dplyr,
     fs,
-    here, 
-    purrr, 
-    rlang, 
-    stringr, 
-    tibble, 
-    checkmate, 
-    readr
+    here,
+    purrr,
+    rlang,
+    stringr,
+    tibble,
+    checkmate,
+    readr,
+    corrplot,
+    rstatix
 Depends: R (>= 4.1.0)
 URL: https://jonotuke.github.io/snipR/
 Suggests: 
