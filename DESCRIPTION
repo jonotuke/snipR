@@ -26,7 +26,11 @@ Imports:
     readr,
     corrplot,
     rstatix,
-    ggplot2
+    ggplot2,
+    patchwork,
+    harrypotter, 
+    tidyr, 
+    withr
 Depends: R (>= 4.1.0)
 URL: https://jonotuke.github.io/snipR/
 Suggests: 
