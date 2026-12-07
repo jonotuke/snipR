@@ -25,7 +25,8 @@ Imports:
     checkmate,
     readr,
     corrplot,
-    rstatix
+    rstatix,
+    ggplot2
 Depends: R (>= 4.1.0)
 URL: https://jonotuke.github.io/snipR/
 Suggests: 
