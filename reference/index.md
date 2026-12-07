@@ -12,3 +12,5 @@
   grabber
 - [`plot_cramer()`](https://jonotuke.github.io/snipR/reference/plot_cramer.md)
   : Plot Cramer matrix
+- [`plot_pv()`](https://jonotuke.github.io/snipR/reference/plot_pv.md) :
+  P-value plot
